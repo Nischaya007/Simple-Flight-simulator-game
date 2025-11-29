@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Simulator Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="gameCanvas"></canvas>
+    
+    <div id="gameUI">
+        <div id="score">Score: <span id="scoreValue">0</span></div>
+        <div id="altitude">Altitude: <span id="altitudeValue">300</span>m</div>
+    </div>
+
+    <div id="controls">
+        <div><span class="key">↑</span> Up | <span class="key">↓</span> Down | <span class="key">←</span> Left | <span class="key">→</span> Right</div>
+        <div style="margin-top: 10px;">Avoid obstacles and collect stars!</div>
+    </div>
+
+    <div id="gameOver">
+        <h1>Game Over!</h1>
+        <p>Final Score: <span id="finalScore">0</span></p>
+        <button id="restartBtn">Play Again</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
